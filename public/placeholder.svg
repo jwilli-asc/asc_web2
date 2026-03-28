@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#f2ecde"/>
+  <rect x="1" y="1" width="798" height="598" fill="none" stroke="#ddb13a" stroke-width="2" stroke-dasharray="8,4"/>
+  <text x="400" y="280" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="600" fill="#435c7d">ASC</text>
+  <text x="400" y="320" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#435c7d" opacity="0.6">Image Placeholder</text>
+</svg>
